@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Simple responsive portfolio template" />
+  <style>
+    :root{
+      --bg:#0f1724; /* dark navy */
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#7c3aed; /* purple */
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; background:linear-gradient(180deg,var(--bg),#071026); color:#e6eef6; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      line-height:1.45; padding:32px;
+    }
+    .container{max-width:980px;margin:0 auto}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .dot{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#4f46e5);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:center;margin-bottom:28px}
+    .card{background:var(--card);padding:22px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .name{font-size:28px;font-weight:700;margin:0}
+    .title{color:var(--muted);margin-top:6px}
+    .cta{display:flex;gap:12px;margin-top:16px}
+    .btn{background:var(--accent);border:none;padding:10px 14px;border-radius:10px;color:white;cursor:pointer}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .profile{display:flex;flex-direction:column;gap:12px;align-items:center}
+    .avatar{width:160px;height:160px;border-radius:18px;object-fit:cover;background:linear-gradient(180deg,#0b1220,#0b1530)}
+    h2{margin:0 0 12px 0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+    .proj-img{width:100%;height:140px;border-radius:10px;object-fit:cover;background:var(--glass)}
+    footer{margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:520px){
+      .grid-3{grid-template-columns:1fr}
+      .profile{align-items:flex-start}
+    }
+    /* small helper classes */
+    .muted{color:var(--muted)}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .tag{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:8px;font-size:13px}
+    .contact-row{display:flex;gap:12px;align-items:center}
+    input,textarea{width:100%;padding:10px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="dot">YN</div>
+        <div>
+          <div style="font-weight:700">Your Name</div>
+          <div class="muted" style="font-size:13px">Web Developer • Designer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <p class="muted" style="margin:0 0 10px 0">Hi — I am</p>
+        <h1 class="name">Your Full Name</h1>
+        <p class="title">I build clean, modern websites and small web apps. I love turning ideas into code.</p>
+        <div class="tags">
+          <div class="tag">HTML</div>
+          <div class="tag">CSS</div>
+          <div class="tag">JavaScript</div>
+          <div class="tag">React</div>
+        </div>
+        <div class="cta">
+          <a class="btn" href="#projects">View work</a>
+          <a class="btn ghost" href="mailto:you@example.com">Email me</a>
+        </div>
+
+        <!-- Edit this bio text to personalize your portfolio -->
+        <div style="margin-top:16px" class="muted">Quick bio: I'm a student / freelancer from [City]. I make websites, small apps and designs. I like learning new things and solving problems with code.</div>
+      </div>
+
+      <aside class="profile card">
+        <!-- Replace src with your photo or avatar -->
+        <img class="avatar" src="data:image/png;base64," alt="avatar">
+        <div style="text-align:center">
+          <div style="font-weight:700">Your Role</div>
+          <div class="muted" style="font-size:13px">Based in City, Country</div>
+        </div>
+        <div style="width:100%;margin-top:8px;">
+          <div style="font-size:13px;margin-bottom:6px" class="muted">Skills</div>
+          <div class="grid-3">
+            <div class="card" style="padding:12px">HTML & CSS</div>
+            <div class="card" style="padding:12px">JavaScript</div>
+            <div class="card" style="padding:12px">React / Next</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="projects" style="margin-top:12px">
+        <!-- Project 1 -->
+        <article class="card">
+          <img class="proj-img" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project image">
+          <h3 style="margin-top:10px;margin-bottom:6px">Project One</h3>
+          <div class="muted">Short description. Tools used: HTML, CSS, JS.</div>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
+            <a class="btn" href="#">Live</a>
+            <a class="btn ghost" href="#">Source</a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card">
+          <img class="proj-img" src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project image">
+          <h3 style="margin-top:10px;margin-bottom:6px">Project Two</h3>
+          <div class="muted">Short description. Tools used: React, API.</div>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
+            <a class="btn" href="#">Live</a>
+            <a class="btn ghost" href="#">Source</a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card">
+          <img class="proj-img" src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project image">
+          <h3 style="margin-top:10px;margin-bottom:6px">Project Three</h3>
+          <div class="muted">Short description. Tools used: UI/UX, Prototype.</div>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
+            <a class="btn" href="#">Live</a>
+            <a class="btn ghost" href="#">Source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <h2>Contact</h2>
+      <div class="card" style="margin-top:10px">
+        <form action="mailto:you@example.com" method="post" enctype="text/plain">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+            <input type="text" name="name" placeholder="Your name">
+            <input type="email" name="email" placeholder="Your email">
+          </div>
+          <div style="margin-top:10px">
+            <textarea name="message" rows="5" placeholder="Message"></textarea>
+          </div>
+          <div style="margin-top:10px;display:flex;gap:8px">
+            <button class="btn" type="submit">Send</button>
+            <a class="btn ghost" href="#">Download CV</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      Built with ❤️ — Replace this text with your own copyright / social links.
+    </footer>
+  </div>
+
+  <!--
+    HOW TO USE / CUSTOMIZE:
+    1) Change "Your Name", "Your Full Name" and other placeholder text with your details.
+    2) Replace avatar src with your photo. You can host images on GitHub, Imgur, or any hosting.
+    3) For each project card: replace image, title, description and set the Live / Source links.
+    4) To publish: save this file as index.html and upload to GitHub Pages, Netlify, Vercel or any static host.
+  -->
+</body>
+</html>
